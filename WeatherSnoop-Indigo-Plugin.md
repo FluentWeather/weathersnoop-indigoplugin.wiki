@@ -25,9 +25,9 @@ WeatherSnoop has many great features, one of which is Bonjour discovery which ma
 3. In the resulting `Create New Device` dialog, select `WeatherSnoop` from the `Type:` popup
 4. Select `WeatherSnoop 3+ Agent` from the `Model:` menu
 5. In the resulting `Configure WeatherSnoop 3+ Agent` dialog, you have some options:
- i. First, you must identify the WeatherSnoop instance - the most convenient way is to select it from the `Select WeatherSnoop instance` popup. This popup shows all WeatherSnoop 3+ instances running on your local network. If you don't see your WeatherSnoop or if it's on a different network, click the `Manually enter network address` checkbox, enter the host and port and click `Scan for Agents`.
- ii. Next, the `Select WeatherSnoop agent` popup list should show all agents that WeatherSnoop has open. If there are none in the list, make sure WeatherSnoop is configured to share data and that it has at least one open agent. You can click `Scan for Agents` if you made any changes in WeatherSnoop.
- iii. Once you've selected the appropriate agent, select the field you want displayed in the `State` column of the Device List. Most people will probably select the temperature but you can select whatever you want.
+  * First, you must identify the WeatherSnoop instance - the most convenient way is to select it from the `Select WeatherSnoop instance` popup. This popup shows all WeatherSnoop 3+ instances running on your local network. If you don't see your WeatherSnoop or if it's on a different network, click the `Manually enter network address` checkbox, enter the host and port and click `Scan for Agents`.
+ * Next, the `Select WeatherSnoop agent` popup list should show all agents that WeatherSnoop has open. If there are none in the list, make sure WeatherSnoop is configured to share data and that it has at least one open agent. You can click `Scan for Agents` if you made any changes in WeatherSnoop.
+ * Once you've selected the appropriate agent, select the field you want displayed in the `State` column of the Device List. Most people will probably select the temperature but you can select whatever you want.
 6. Click `Save`
 7. Name the timer something useful and close the `Create New Device` dialog
 
