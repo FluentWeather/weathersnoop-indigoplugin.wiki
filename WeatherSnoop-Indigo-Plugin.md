@@ -1,4 +1,4 @@
-Welcome to the WeatherSnoop plug-in for Indigo!
+## Welcome to the WeatherSnoop plug-in for Indigo!
 
 This plugin allows you to get data from the WeatherSnoop application into [Indigo](http://www.indigodomo.com). You may create as many “Weather Station” devices as you like - one for each instance of WeatherSnoop that you have (WeatherSnoop 2.x only supports one station at a time, whereas WeatherSnoop 3, 4, and 5 can have multiple stations known as agents).
 
