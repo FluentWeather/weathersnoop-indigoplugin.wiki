@@ -35,7 +35,7 @@ As stated above, the device states presented in the device will vary based on wh
 
 ## WeatherSnoop 2 Support
 
-WeatherSnoop 2 support has been removed as of version 3.2.0, so use 3.1.0 if needed.
+WeatherSnoop 2 support has been removed as of version 3.2.0, but is [still available in 3.1.0](https://github.com/FluentWeather/weathersnoop-indigoplugin/releases/tag/3.1.0).
 
 ## Scripting Support
 
