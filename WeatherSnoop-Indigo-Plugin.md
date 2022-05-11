@@ -37,60 +37,6 @@ As stated above, the device states presented in the device will vary based on wh
 
 WeatherSnoop 2 support has been removed as of version 3.2.0, so use 3.1.0 if needed.
 
-### Device States
-
-You can trigger off of various state changes on a Weather Station - like when the temperature or wind direction change. Some of these states don't make for good triggers but will provide some nice information on a control page.
-
-Weather Station device types provide you with several device states that you can use in the Trigger dialog:
-
-* `Forecast` - A word or two that describes conditions as supplied by the weather station
-* `Outdoor Temperature °F` - Outdoor temperature in Fahrenheit
-* `Outdoor Temperature °C` - Outdoor temperature in Celsius
-* `Indoor Temperature °F` - Indoor temperature in Fahrenheit
-* `Indoor Temperature °C` - Indoor temperature in Celsius
-* `Temperature Sensor # °F` - Up to 10 different external temperature sensors in Fahrenheit
-* `Temperature Sensor # °C` - Up to 10 different external temperature sensors in Celsius
-* `Outdoor Relative Humidity` - The relative humidity outside
-* `Indoor Relative Humidity` - The relative humidity inside
-* `Humidity Sensor #` - The relative humidity for up to 10 external humidity sensors
-* `Outdoor Dew Point °F` - Outside dew point in Fahrenheit
-* `Outdoor Dew Point °C` - Outside dew point in Celsius
-* `Indoor Dew Point °F` - Inside dew point in Fahrenheit
-* `Indoor Dew Point °C` - Inside dew point in Celsius
-* `Outdoor Heat Index °F` - Outside heat index in Fahrenheit
-* `Outdoor Heat Index °C` - Outside heat index in Celsius
-* `Indoor Heat Index °F` - Inside heat index in Fahrenheit
-* `Indoor Heat Index °C` - Inside heat index in Celsius
-* `Wind Degrees` - Wind direction in degrees
-* `Wind MPH` - Wind speed in miles per hour
-* `Wind KPH` - Wind speed in kilometers per hour
-* `Wind Knots` - Wind speed in knots
-* `Wind Gust MPH` - Wind gust speed in miles per hour
-* `Wind Gust KPH` - Wind gust speed in kilometers per hour
-* `Wind Gust Knots` - Wind gust speed in knots
-* `Wind Chill °F` - Outside wind chill in Fahrenheit
-* `Wind Chill °C` - Outside wind chill in Celsius
-* `Pressure Trend` - A word or two describing the pressure trend
-* `Pressure (inches)` - Pressure in inches
-* `Pressure (mbar)` - Pressure in millibars
-* `Rain Rate Inches per Hour` - The current rain rate in inches per hour
-* `Rain Rate Millimeters per Hour` - The current rain rate in millimeters per hour
-* `Rain Today Inches` - Today's rain total in inches
-* `Rain Today Millimeters` - Today's rain total in millimeters
-* `Rain Yesterday Inches` - Yesterday's rain total in inches
-* `Rain Yesterday Millimeters` - Yesterday's rain total in millimeters
-* `Rain Two Day Inches` - Today's + Yesterday's rain total in inches (useful for sprinkler watering logic)
-* `Rain Two Day Millimeters` - Today's + Yesterday's rain total in millimeters (useful for sprinkler watering logic)
-* `Rain Month Inches` - This month's rain total in inches
-* `Rain Month Millimeters` - This month's rain total in millimeters
-* `Rain Year Inches` - This year's rain total in inches
-* `Rain Year Millimeters` - This year's rain total in millimeters
-* `Rain Total Inches` - The rain total in inches for the life of this station (or it's last reset)
-* `Rain Total Millimeters` - The rain total in millimeters for the life of this station (or it's last reset)
-* `Location` - The name of the station as specified in WeatherSnoop
-* `Latitude` - Latitude of the station as specified in WeatherSnoop
-* `Longitude` - Longitude of the station as specified in WeatherSnoop
-
 ## Scripting Support
 
 Here's the plugin ID in case you need to programmatically restart the plugin:
