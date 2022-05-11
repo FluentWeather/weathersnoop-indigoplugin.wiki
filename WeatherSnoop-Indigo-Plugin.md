@@ -1,6 +1,6 @@
 ## Welcome to the WeatherSnoop plug-in for Indigo!
 
-This plugin allows you to get data from the WeatherSnoop application into [Indigo](http://www.indigodomo.com). You may create as many “Weather Station” devices as you like - one for each instance of WeatherSnoop that you have.
+This plugin allows you to get data from WeatherSnoop or [Fluent Weather](http://www.fluentknows.com/) into [Indigo](http://www.indigodomo.com). You may create as many “Weather Station” devices as you like - one for each instance of WeatherSnoop that you have.
 
 WeatherSnoop, with it's ability to connect to local weather station hardware (it supports a wide variety of hardware) is a great way to get weather data into Indigo for use in your home automation logic.
 
