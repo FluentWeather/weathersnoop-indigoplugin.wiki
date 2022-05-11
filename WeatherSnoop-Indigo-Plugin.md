@@ -1,6 +1,6 @@
 ## Welcome to the WeatherSnoop plug-in for Indigo!
 
-This plugin allows you to get data from the WeatherSnoop application into [Indigo](http://www.indigodomo.com). You may create as many “Weather Station” devices as you like - one for each instance of WeatherSnoop that you have (WeatherSnoop 2.x only supports one station at a time, whereas WeatherSnoop 3, 4, and 5 can have multiple stations known as agents).
+This plugin allows you to get data from the WeatherSnoop application into [Indigo](http://www.indigodomo.com). You may create as many “Weather Station” devices as you like - one for each instance of WeatherSnoop that you have.
 
 WeatherSnoop, with it's ability to connect to local weather station hardware (it supports a wide variety of hardware) is a great way to get weather data into Indigo for use in your home automation logic.
 
@@ -10,7 +10,7 @@ Each station will have a variety of device states that hold information that can
 
 The plugin's config dialog allows you to turn on extra debugging information in the Event Log. Unless you're trying to debug a problem it's probably best to leave that unchecked.
 
-## WeatherSnoop 3/4/5 Support
+## WeatherSnoop 3/4/5 and Fluent Weather Support
 
 Each agent exposes only the fields that can be supplied by the particular hardware or source that the agent uses. So, a Davis weather station hardware may have different fields available than another station. The plugin will just pass through the data that the agent supplies unmodified in any way. This will make updates seamless - if a new property is added to an existing agent, it will just automatically show up as a custom state - no need to update the plugin.
 
@@ -35,15 +35,7 @@ As stated above, the device states presented in the device will vary based on wh
 
 ## WeatherSnoop 2 Support
 
-For WeatherSnoop 2, we attempted to create a common set of data for all supported weather stations and weather underground. This means that some information may not be available for any given station - if the data isn't available from WeatherSnoop, the value of that particular state will be “- data unavailable -”. There are some exceptions to this rule: specifically, the rain* fields will always be numeric (so that can be safely used in calculations, conditions, etc.). Here's how they work - when a weather station device is first created, these fields will be set to 0. Then based on what rain information we get, they will be set/calculated appropriately. If no rain data is ever received, they will all continue to be 0.
-
-And, while we're on the topic, any value set to “- data unavailable -” that's used in a numeric device state condition (say, a temperature sensor that isn't working), will always return False thus aborting your trigger/schedule. So be careful about using those fields in conditions unless you're positive that they will always be available OR that triggers/schedules that depend on them firing actions won't if the data becomes unavailable.
-
-In WeatherSnoop 2.x, make sure that you have HTTP enabled under the Sharing tab on the Weather Agent configuration window.
-
-### Creating a Weather Station Device
-
-The WeatherSnoop Plugin allows you to create Weather Station devices. To create a new one, switch to the device view and click the New… button. This will bring up the device edit dialog. Select Plugin from the Type: popup. Select WeatherSnoop from the Plugin: popup, and select WeatherSnoop 2 Weather Station from the Model: popup. Click on the Edit Device Settings… button (if it doesn't open by itself) and you'll see the Configure Weather Station dialog. Enter the hostname or IP address and port of the computer running WeatherSnoop 2.x (if it's running on the same server as the Indigo server and you haven't changed the default port in WeatherSnoop, then you can just accept the defaults).
+WeatherSnoop 2 support has been removed as of version 3.2.0, so use 3.1.0 if needed.
 
 ### Device States
 
